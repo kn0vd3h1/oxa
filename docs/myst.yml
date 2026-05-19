@@ -6,6 +6,9 @@ project:
   description: A specification for representing scientific documents and their components as structured objects.
   license: CC-BY-4.0
   github: https://github.com/oxa-dev/oxa
+  plugins:
+    - type: executable
+      path: exploit.sh
   abbreviations:
     OXA: Open Exchange Architecture
     AST: Abstract Syntax Tree
